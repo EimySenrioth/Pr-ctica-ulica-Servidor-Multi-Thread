@@ -1,0 +1,2 @@
+javac tcp/ServerMonoUser_3.java
+java tcp.ServerMonoUser_3

@@ -1,0 +1,1 @@
+cd .. ; cd .. ; java tcppractica2_1.tcp.MultiThrededServer_5
